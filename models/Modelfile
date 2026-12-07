@@ -1,0 +1,12 @@
+# Ollama 自定义模型构建文件
+#
+# 使用前请先下载 Qwen3-8B 的 GGUF 权重放到本目录：
+#   https://huggingface.co/Qwen/Qwen3-8B-GGUF
+#   文件命名：Qwen3-8B-Q4_K_M.gguf
+#
+# 然后用 Ollama 构建模型（在 models 目录下执行）：
+#   ollama create qwen3-8b -f Modelfile
+#
+# 注意：模型权重文件（.gguf）体积大，未提交到 Git，请自行下载。
+
+FROM ./Qwen3-8B-Q4_K_M.gguf

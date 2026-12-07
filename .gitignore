@@ -1,0 +1,31 @@
+# ============================================================
+# thui_subtitle - .gitignore
+# 开源上传时排除大文件/媒体资源/虚拟环境
+# ============================================================
+
+# Python 虚拟环境（1.3GB）
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地大模型权重（4.7GB）
+models/*.gguf
+models/*.bin
+
+# 媒体资源：视频（4.7GB）
+assets/video/*.mp4
+assets/video/*.mkv
+assets/video/*.mov
+assets/video/*.avi
+
+# 媒体资源：音频
+assets/audio/*.wav
+assets/audio/*.mp3
+assets/audio/*.flac
+assets/audio/*.m4a
+
+# macOS
+.DS_Store
